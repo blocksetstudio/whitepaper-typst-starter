@@ -1,0 +1,6 @@
+bin/
+fonts/*
+!fonts/use/
+examples/*/_build/
+examples/*/output.pdf
+__pycache__/
