@@ -55,7 +55,6 @@ Invoke any figure directly from `content.md`:
 
 Need your Notion, GitBook, or Word docs turned into an investor-grade PDF in 48 hours?
 
-- Telegram: [@blocksetstudio](https://t.me/blocksetstudio)
 - X: [@blocksetstudio](https://x.com/blocksetstudio)
 - Email: [blocksetstudio@proton.me](mailto:blocksetstudio@proton.me)
 
